@@ -1,17 +1,17 @@
-# eduGit-Github Repository에 오신 것을 환영합니다!
+# Introduction
 
-### eduGit-Github Repository는 다음과 같은 목적으로 생성되었습니다.
+## 프로젝트 개요
 
 * 충청북도 지역 학생들의 오픈소스SW 커뮤니티 구축 및 활성화
 * 오픈소스SW 활용 프로젝트 기획 및 협업
 * 오픈소스SW 기반 개발환경의 이해와 오픈소스SW 활용 역량 강화
 
-### eduGit-Github Repository의 개발과정은 다음과 같습니다.
+## 프로젝트 개발과정
 
 1. https://github.com/andreasbm/web-skills 의 Github 오픈소스를 clone
 2. 주어진 오픈소스SW를 팀 내에서 정한 주제에 맞게 수정하면서 협업 
 
-### eduGit-Github OpenSW는 다음과 같은 목적으로 제작되었습니다.
+### 프로젝트 제작 목적
 
 > **충청북도 지역 학생들의 오픈소스SW 커뮤니티 구축 및 활성화**
   
